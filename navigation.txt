@@ -1,0 +1,82 @@
+CSS NAVIGATION (index.css)
+=========================
+
+HTML ID               CSS selector line(s)     Notes
+--------------------  ------------------------  ------------------------------
+whole-content         458                       #whole-content
+nav-bar               92                        #nav-bar
+sub-nav-bar           Not found                 No direct ID selector
+logo                  233                       #logo
+content-nav-bar       107                       #content-nav-bar
+hero                  732, 745, 749             #hero and nested hero selectors
+about-us              54-57                     Included in grouped selector
+about-us-content      Not found                 No direct ID selector
+scrolls               303, 312, 316             #scrolls and scrollbar selectors
+rumah-akademi         54-57                     Included in grouped selector
+asesmen-anak          54-57                     Included in grouped selector
+bantuan-psikolog      54-57                     Included in grouped selector
+online-schedule       Not found                 No direct ID selector
+
+The line numbers refer to selector lines in index.css. They may change when
+that file is edited. "Not found" means there is no selector targeting that ID
+directly in the current stylesheet.
+
+
+HTML CLASSES
+============
+
+HTML class           CSS selector line(s)     Notes
+-------------------  ------------------------  ------------------------------
+top-gradient         Not found                 No direct class selector
+services             119, 128, 146, 150,       Includes active and dropdown
+                     171, 176, 192, 205, 214   state selectors
+dropdown             156, 171, 176, 192,       Includes list item/link styles
+                     205, 214, 222, 227
+hero-content         745, 749                  Nested under #hero
+about-us-content     243, 763                  Includes responsive rule
+about-us-text        257, 271, 277, 774        Includes heading, paragraph,
+                                               and responsive selectors
+mission-vision-image 283, 621, 768             Includes responsive rule
+our-mission          359
+point                321, 340, 345, 351        Shared point-card styles
+our-vision            366
+our-approach          373
+contents-group        Not found                 No direct class selector
+content-section       295, 384, 394, 400,       Includes nested content styles
+                     409
+target-section        53                        Grouped scroll-margin selector
+options-btn           409, 420, 427, 431,       Includes list and link states
+                     448
+btn                   Not found                 Styled through surrounding/
+                                               element selectors, not .btn
+wrap-bottom           471, 482, 486, 491,       Includes nested list/card styles
+                     512, 517, 526, 535, 542,
+                     549
+rumah-akademi-poin1   535                       Nested under .wrap-bottom li
+rumah-akademi-poin2   542                       Nested under .wrap-bottom li
+rumah-akademi-poin3   549                       Nested under .wrap-bottom li
+wrap-topper           559, 574, 578, 778,       Includes responsive rules
+                     783
+schedule-text         578, 583, 597, 603,       Includes responsive rules
+                     783, 787
+schedule-pics         609, 769                  Includes responsive rule
+offline-schedule-warp 636, 647, 651, 656,       Includes nested card styles
+                     675, 680, 689, 697, 704,
+                     722
+cards                 656, 675, 680, 689,       All styles are nested under
+                     697, 704, 722             .offline-schedule-warp
+c1-h2                 Not found                 No dedicated class selector
+c1-p                  Not found                 No dedicated class selector
+c1-h3                 Not found                 No dedicated class selector
+c2-h2                 Not found                 No dedicated class selector
+c2-p                  Not found                 No dedicated class selector
+c2-h3                 Not found                 No dedicated class selector
+c3-h2                 Not found                 No dedicated class selector
+c3-p                  Not found                 No dedicated class selector
+c3-h3                 Not found                 No dedicated class selector
+btn-more              704, 722                  Nested under .cards
+underlined-text       
+
+The class entries list CSS selectors that contain the class, including
+selectors nested beneath a parent class or ID. "Not found" means no selector
+in index.css currently contains that class.
